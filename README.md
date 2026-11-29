@@ -27,10 +27,12 @@ Profile: https://leetcode.com/u/bhaviiishya/
 ## Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/meyesfuture/leetcode-grinding/tree/master/0098-validate-binary-search-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/meyesfuture/leetcode-grinding/tree/master/2236-root-equals-sum-of-children) |
 ## Binary Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/meyesfuture/leetcode-grinding/tree/master/0098-validate-binary-search-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/meyesfuture/leetcode-grinding/tree/master/2236-root-equals-sum-of-children) |
 ## Breadth-First Search
 |  |
@@ -40,6 +42,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 ## Depth-First Search
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/meyesfuture/leetcode-grinding/tree/master/0098-validate-binary-search-tree) |
 | [0733-flood-fill](https://github.com/meyesfuture/leetcode-grinding/tree/master/0733-flood-fill) |
 ## Stack
 |  |
@@ -57,4 +60,8 @@ Profile: https://leetcode.com/u/bhaviiishya/
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/meyesfuture/leetcode-grinding/tree/master/0175-combine-two-tables) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/meyesfuture/leetcode-grinding/tree/master/0098-validate-binary-search-tree) |
 <!---LeetCode Topics End-->
