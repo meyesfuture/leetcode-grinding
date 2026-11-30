@@ -10,6 +10,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/meyesfuture/leetcode-grinding/tree/master/0048-rotate-image) |
+| [0283-move-zeroes](https://github.com/meyesfuture/leetcode-grinding/tree/master/0283-move-zeroes) |
 | [0733-flood-fill](https://github.com/meyesfuture/leetcode-grinding/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/meyesfuture/leetcode-grinding/tree/master/0994-rotting-oranges) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/meyesfuture/leetcode-grinding/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -70,6 +71,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 ## Two Pointers
 |  |
 | ------- |
+| [0283-move-zeroes](https://github.com/meyesfuture/leetcode-grinding/tree/master/0283-move-zeroes) |
 | [1768-merge-strings-alternately](https://github.com/meyesfuture/leetcode-grinding/tree/master/1768-merge-strings-alternately) |
 ## String
 |  |
