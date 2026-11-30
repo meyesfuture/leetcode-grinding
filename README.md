@@ -52,6 +52,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/meyesfuture/leetcode-grinding/tree/master/0155-min-stack) |
+| [2390-removing-stars-from-a-string](https://github.com/meyesfuture/leetcode-grinding/tree/master/2390-removing-stars-from-a-string) |
 ## Design
 |  |
 | ------- |
@@ -79,4 +80,9 @@ Profile: https://leetcode.com/u/bhaviiishya/
 | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/meyesfuture/leetcode-grinding/tree/master/0151-reverse-words-in-a-string) |
 | [1768-merge-strings-alternately](https://github.com/meyesfuture/leetcode-grinding/tree/master/1768-merge-strings-alternately) |
+| [2390-removing-stars-from-a-string](https://github.com/meyesfuture/leetcode-grinding/tree/master/2390-removing-stars-from-a-string) |
+## Simulation
+|  |
+| ------- |
+| [2390-removing-stars-from-a-string](https://github.com/meyesfuture/leetcode-grinding/tree/master/2390-removing-stars-from-a-string) |
 <!---LeetCode Topics End-->
