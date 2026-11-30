@@ -28,11 +28,13 @@ Profile: https://leetcode.com/u/bhaviiishya/
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/meyesfuture/leetcode-grinding/tree/master/0098-validate-binary-search-tree) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/meyesfuture/leetcode-grinding/tree/master/0129-sum-root-to-leaf-numbers) |
 | [2236-root-equals-sum-of-children](https://github.com/meyesfuture/leetcode-grinding/tree/master/2236-root-equals-sum-of-children) |
 ## Binary Tree
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/meyesfuture/leetcode-grinding/tree/master/0098-validate-binary-search-tree) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/meyesfuture/leetcode-grinding/tree/master/0129-sum-root-to-leaf-numbers) |
 | [2236-root-equals-sum-of-children](https://github.com/meyesfuture/leetcode-grinding/tree/master/2236-root-equals-sum-of-children) |
 ## Breadth-First Search
 |  |
@@ -43,6 +45,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/meyesfuture/leetcode-grinding/tree/master/0098-validate-binary-search-tree) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/meyesfuture/leetcode-grinding/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0733-flood-fill](https://github.com/meyesfuture/leetcode-grinding/tree/master/0733-flood-fill) |
 ## Stack
 |  |
