@@ -76,6 +76,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/meyesfuture/leetcode-grinding/tree/master/0098-validate-binary-search-tree) |
+| [0374-guess-number-higher-or-lower](https://github.com/meyesfuture/leetcode-grinding/tree/master/0374-guess-number-higher-or-lower) |
 | [0700-search-in-a-binary-search-tree](https://github.com/meyesfuture/leetcode-grinding/tree/master/0700-search-in-a-binary-search-tree) |
 ## Two Pointers
 |  |
@@ -102,4 +103,8 @@ Profile: https://leetcode.com/u/bhaviiishya/
 |  |
 | ------- |
 | [1679-max-number-of-k-sum-pairs](https://github.com/meyesfuture/leetcode-grinding/tree/master/1679-max-number-of-k-sum-pairs) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/meyesfuture/leetcode-grinding/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
