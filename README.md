@@ -14,6 +14,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 | [0733-flood-fill](https://github.com/meyesfuture/leetcode-grinding/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/meyesfuture/leetcode-grinding/tree/master/0994-rotting-oranges) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/meyesfuture/leetcode-grinding/tree/master/1679-max-number-of-k-sum-pairs) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/meyesfuture/leetcode-grinding/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/meyesfuture/leetcode-grinding/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 ## Math
 |  |
@@ -78,6 +79,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 | [0098-validate-binary-search-tree](https://github.com/meyesfuture/leetcode-grinding/tree/master/0098-validate-binary-search-tree) |
 | [0374-guess-number-higher-or-lower](https://github.com/meyesfuture/leetcode-grinding/tree/master/0374-guess-number-higher-or-lower) |
 | [0700-search-in-a-binary-search-tree](https://github.com/meyesfuture/leetcode-grinding/tree/master/0700-search-in-a-binary-search-tree) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/meyesfuture/leetcode-grinding/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Two Pointers
 |  |
 | ------- |
@@ -85,6 +87,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 | [0283-move-zeroes](https://github.com/meyesfuture/leetcode-grinding/tree/master/0283-move-zeroes) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/meyesfuture/leetcode-grinding/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/meyesfuture/leetcode-grinding/tree/master/1768-merge-strings-alternately) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/meyesfuture/leetcode-grinding/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## String
 |  |
 | ------- |
@@ -103,6 +106,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 |  |
 | ------- |
 | [1679-max-number-of-k-sum-pairs](https://github.com/meyesfuture/leetcode-grinding/tree/master/1679-max-number-of-k-sum-pairs) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/meyesfuture/leetcode-grinding/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Interactive
 |  |
 | ------- |
