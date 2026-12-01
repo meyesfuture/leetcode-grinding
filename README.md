@@ -13,6 +13,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 | [0283-move-zeroes](https://github.com/meyesfuture/leetcode-grinding/tree/master/0283-move-zeroes) |
 | [0733-flood-fill](https://github.com/meyesfuture/leetcode-grinding/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/meyesfuture/leetcode-grinding/tree/master/0994-rotting-oranges) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/meyesfuture/leetcode-grinding/tree/master/1679-max-number-of-k-sum-pairs) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/meyesfuture/leetcode-grinding/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 ## Math
 |  |
@@ -74,6 +75,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/meyesfuture/leetcode-grinding/tree/master/0151-reverse-words-in-a-string) |
 | [0283-move-zeroes](https://github.com/meyesfuture/leetcode-grinding/tree/master/0283-move-zeroes) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/meyesfuture/leetcode-grinding/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/meyesfuture/leetcode-grinding/tree/master/1768-merge-strings-alternately) |
 ## String
 |  |
@@ -85,4 +87,12 @@ Profile: https://leetcode.com/u/bhaviiishya/
 |  |
 | ------- |
 | [2390-removing-stars-from-a-string](https://github.com/meyesfuture/leetcode-grinding/tree/master/2390-removing-stars-from-a-string) |
+## Hash Table
+|  |
+| ------- |
+| [1679-max-number-of-k-sum-pairs](https://github.com/meyesfuture/leetcode-grinding/tree/master/1679-max-number-of-k-sum-pairs) |
+## Sorting
+|  |
+| ------- |
+| [1679-max-number-of-k-sum-pairs](https://github.com/meyesfuture/leetcode-grinding/tree/master/1679-max-number-of-k-sum-pairs) |
 <!---LeetCode Topics End-->
