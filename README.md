@@ -12,6 +12,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 | [0048-rotate-image](https://github.com/meyesfuture/leetcode-grinding/tree/master/0048-rotate-image) |
 | [0283-move-zeroes](https://github.com/meyesfuture/leetcode-grinding/tree/master/0283-move-zeroes) |
 | [0733-flood-fill](https://github.com/meyesfuture/leetcode-grinding/tree/master/0733-flood-fill) |
+| [0735-asteroid-collision](https://github.com/meyesfuture/leetcode-grinding/tree/master/0735-asteroid-collision) |
 | [0994-rotting-oranges](https://github.com/meyesfuture/leetcode-grinding/tree/master/0994-rotting-oranges) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/meyesfuture/leetcode-grinding/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/meyesfuture/leetcode-grinding/tree/master/2300-successful-pairs-of-spells-and-potions) |
@@ -60,6 +61,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/meyesfuture/leetcode-grinding/tree/master/0155-min-stack) |
+| [0735-asteroid-collision](https://github.com/meyesfuture/leetcode-grinding/tree/master/0735-asteroid-collision) |
 | [2390-removing-stars-from-a-string](https://github.com/meyesfuture/leetcode-grinding/tree/master/2390-removing-stars-from-a-string) |
 ## Design
 |  |
@@ -97,6 +99,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/meyesfuture/leetcode-grinding/tree/master/0735-asteroid-collision) |
 | [2390-removing-stars-from-a-string](https://github.com/meyesfuture/leetcode-grinding/tree/master/2390-removing-stars-from-a-string) |
 ## Hash Table
 |  |
