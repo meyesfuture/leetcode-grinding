@@ -34,6 +34,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 | [0098-validate-binary-search-tree](https://github.com/meyesfuture/leetcode-grinding/tree/master/0098-validate-binary-search-tree) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/meyesfuture/leetcode-grinding/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0700-search-in-a-binary-search-tree](https://github.com/meyesfuture/leetcode-grinding/tree/master/0700-search-in-a-binary-search-tree) |
+| [0872-leaf-similar-trees](https://github.com/meyesfuture/leetcode-grinding/tree/master/0872-leaf-similar-trees) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/meyesfuture/leetcode-grinding/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/meyesfuture/leetcode-grinding/tree/master/2236-root-equals-sum-of-children) |
 ## Binary Tree
@@ -42,6 +43,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 | [0098-validate-binary-search-tree](https://github.com/meyesfuture/leetcode-grinding/tree/master/0098-validate-binary-search-tree) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/meyesfuture/leetcode-grinding/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0700-search-in-a-binary-search-tree](https://github.com/meyesfuture/leetcode-grinding/tree/master/0700-search-in-a-binary-search-tree) |
+| [0872-leaf-similar-trees](https://github.com/meyesfuture/leetcode-grinding/tree/master/0872-leaf-similar-trees) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/meyesfuture/leetcode-grinding/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/meyesfuture/leetcode-grinding/tree/master/2236-root-equals-sum-of-children) |
 ## Breadth-First Search
@@ -56,6 +58,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 | [0098-validate-binary-search-tree](https://github.com/meyesfuture/leetcode-grinding/tree/master/0098-validate-binary-search-tree) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/meyesfuture/leetcode-grinding/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0733-flood-fill](https://github.com/meyesfuture/leetcode-grinding/tree/master/0733-flood-fill) |
+| [0872-leaf-similar-trees](https://github.com/meyesfuture/leetcode-grinding/tree/master/0872-leaf-similar-trees) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/meyesfuture/leetcode-grinding/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 ## Stack
 |  |
