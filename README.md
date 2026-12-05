@@ -93,6 +93,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 | [0283-move-zeroes](https://github.com/meyesfuture/leetcode-grinding/tree/master/0283-move-zeroes) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/meyesfuture/leetcode-grinding/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/meyesfuture/leetcode-grinding/tree/master/1768-merge-strings-alternately) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/meyesfuture/leetcode-grinding/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/meyesfuture/leetcode-grinding/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## String
 |  |
@@ -124,4 +125,8 @@ Profile: https://leetcode.com/u/bhaviiishya/
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/meyesfuture/leetcode-grinding/tree/master/0643-maximum-average-subarray-i) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/meyesfuture/leetcode-grinding/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+## Linked List
+|  |
+| ------- |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/meyesfuture/leetcode-grinding/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 <!---LeetCode Topics End-->
