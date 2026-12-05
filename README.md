@@ -67,6 +67,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 | [0155-min-stack](https://github.com/meyesfuture/leetcode-grinding/tree/master/0155-min-stack) |
 | [0735-asteroid-collision](https://github.com/meyesfuture/leetcode-grinding/tree/master/0735-asteroid-collision) |
 | [2390-removing-stars-from-a-string](https://github.com/meyesfuture/leetcode-grinding/tree/master/2390-removing-stars-from-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/meyesfuture/leetcode-grinding/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Design
 |  |
 | ------- |
@@ -102,11 +103,13 @@ Profile: https://leetcode.com/u/bhaviiishya/
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/meyesfuture/leetcode-grinding/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1768-merge-strings-alternately](https://github.com/meyesfuture/leetcode-grinding/tree/master/1768-merge-strings-alternately) |
 | [2390-removing-stars-from-a-string](https://github.com/meyesfuture/leetcode-grinding/tree/master/2390-removing-stars-from-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/meyesfuture/leetcode-grinding/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/meyesfuture/leetcode-grinding/tree/master/0735-asteroid-collision) |
 | [2390-removing-stars-from-a-string](https://github.com/meyesfuture/leetcode-grinding/tree/master/2390-removing-stars-from-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/meyesfuture/leetcode-grinding/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Hash Table
 |  |
 | ------- |
