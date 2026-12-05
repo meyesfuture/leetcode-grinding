@@ -11,6 +11,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 | ------- |
 | [0048-rotate-image](https://github.com/meyesfuture/leetcode-grinding/tree/master/0048-rotate-image) |
 | [0283-move-zeroes](https://github.com/meyesfuture/leetcode-grinding/tree/master/0283-move-zeroes) |
+| [0643-maximum-average-subarray-i](https://github.com/meyesfuture/leetcode-grinding/tree/master/0643-maximum-average-subarray-i) |
 | [0733-flood-fill](https://github.com/meyesfuture/leetcode-grinding/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/meyesfuture/leetcode-grinding/tree/master/0735-asteroid-collision) |
 | [0994-rotting-oranges](https://github.com/meyesfuture/leetcode-grinding/tree/master/0994-rotting-oranges) |
@@ -121,5 +122,6 @@ Profile: https://leetcode.com/u/bhaviiishya/
 ## Sliding Window
 |  |
 | ------- |
+| [0643-maximum-average-subarray-i](https://github.com/meyesfuture/leetcode-grinding/tree/master/0643-maximum-average-subarray-i) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/meyesfuture/leetcode-grinding/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 <!---LeetCode Topics End-->
