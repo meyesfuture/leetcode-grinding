@@ -66,6 +66,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 | ------- |
 | [0155-min-stack](https://github.com/meyesfuture/leetcode-grinding/tree/master/0155-min-stack) |
 | [0735-asteroid-collision](https://github.com/meyesfuture/leetcode-grinding/tree/master/0735-asteroid-collision) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/meyesfuture/leetcode-grinding/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2390-removing-stars-from-a-string](https://github.com/meyesfuture/leetcode-grinding/tree/master/2390-removing-stars-from-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/meyesfuture/leetcode-grinding/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Design
@@ -95,6 +96,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 | [1679-max-number-of-k-sum-pairs](https://github.com/meyesfuture/leetcode-grinding/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/meyesfuture/leetcode-grinding/tree/master/1768-merge-strings-alternately) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/meyesfuture/leetcode-grinding/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/meyesfuture/leetcode-grinding/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/meyesfuture/leetcode-grinding/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## String
 |  |
@@ -132,4 +134,5 @@ Profile: https://leetcode.com/u/bhaviiishya/
 |  |
 | ------- |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/meyesfuture/leetcode-grinding/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/meyesfuture/leetcode-grinding/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 <!---LeetCode Topics End-->
