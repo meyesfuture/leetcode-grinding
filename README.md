@@ -12,6 +12,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 | [0048-rotate-image](https://github.com/meyesfuture/leetcode-grinding/tree/master/0048-rotate-image) |
 | [0283-move-zeroes](https://github.com/meyesfuture/leetcode-grinding/tree/master/0283-move-zeroes) |
 | [0643-maximum-average-subarray-i](https://github.com/meyesfuture/leetcode-grinding/tree/master/0643-maximum-average-subarray-i) |
+| [0724-find-pivot-index](https://github.com/meyesfuture/leetcode-grinding/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/meyesfuture/leetcode-grinding/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/meyesfuture/leetcode-grinding/tree/master/0735-asteroid-collision) |
 | [0994-rotting-oranges](https://github.com/meyesfuture/leetcode-grinding/tree/master/0994-rotting-oranges) |
@@ -139,5 +140,6 @@ Profile: https://leetcode.com/u/bhaviiishya/
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/meyesfuture/leetcode-grinding/tree/master/0724-find-pivot-index) |
 | [2256-minimum-average-difference](https://github.com/meyesfuture/leetcode-grinding/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
