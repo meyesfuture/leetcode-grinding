@@ -10,18 +10,7 @@ public:
             ans += str1[i];
         }
         return ans;
-        while(ans.size() != 1){
-            int mid = ans.size() / 2;
-            string s1 = ans.substr(0, mid); 
-            string s2 = ans.substr(mid);
-
-            if(s1 + s2 != s2 + s1){
-                return ans;
-            }
-            ans = s1;
-        }
-
-        return ans;
+        
     }
 };
 
