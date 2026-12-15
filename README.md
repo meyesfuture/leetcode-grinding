@@ -24,6 +24,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/meyesfuture/leetcode-grinding/tree/master/0048-rotate-image) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/meyesfuture/leetcode-grinding/tree/master/1071-greatest-common-divisor-of-strings) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/meyesfuture/leetcode-grinding/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Matrix
 |  |
@@ -104,6 +105,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 |  |
 | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/meyesfuture/leetcode-grinding/tree/master/0151-reverse-words-in-a-string) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/meyesfuture/leetcode-grinding/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/meyesfuture/leetcode-grinding/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1768-merge-strings-alternately](https://github.com/meyesfuture/leetcode-grinding/tree/master/1768-merge-strings-alternately) |
 | [1844-replace-all-digits-with-characters](https://github.com/meyesfuture/leetcode-grinding/tree/master/1844-replace-all-digits-with-characters) |
@@ -143,4 +145,12 @@ Profile: https://leetcode.com/u/bhaviiishya/
 | ------- |
 | [0724-find-pivot-index](https://github.com/meyesfuture/leetcode-grinding/tree/master/0724-find-pivot-index) |
 | [2256-minimum-average-difference](https://github.com/meyesfuture/leetcode-grinding/tree/master/2256-minimum-average-difference) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/meyesfuture/leetcode-grinding/tree/master/1071-greatest-common-divisor-of-strings) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/meyesfuture/leetcode-grinding/tree/master/1071-greatest-common-divisor-of-strings) |
 <!---LeetCode Topics End-->
