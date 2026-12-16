@@ -11,6 +11,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 | ------- |
 | [0048-rotate-image](https://github.com/meyesfuture/leetcode-grinding/tree/master/0048-rotate-image) |
 | [0283-move-zeroes](https://github.com/meyesfuture/leetcode-grinding/tree/master/0283-move-zeroes) |
+| [0605-can-place-flowers](https://github.com/meyesfuture/leetcode-grinding/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/meyesfuture/leetcode-grinding/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/meyesfuture/leetcode-grinding/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/meyesfuture/leetcode-grinding/tree/master/0733-flood-fill) |
@@ -80,6 +81,7 @@ Profile: https://leetcode.com/u/bhaviiishya/
 ## Greedy
 |  |
 | ------- |
+| [0605-can-place-flowers](https://github.com/meyesfuture/leetcode-grinding/tree/master/0605-can-place-flowers) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/meyesfuture/leetcode-grinding/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Database
 |  |
